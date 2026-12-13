@@ -19,15 +19,15 @@ export default function Home({ featuredProjects, featuredPosts }: HomePageProps)
   // A compact at-a-glance record strip for the hero.
   const titleBlock = [
     { k: "Name", v: "Peru N" },
-    { k: "Focus", v: "Architecture · Cloud · Security" },
+    { k: "Focus", v: "AppSec · AI Security · Platform" },
     { k: "Contact", v: "Email", href: siteProfile.emailUrl },
     { k: "Featured repo", v: "Agentic IaC Reviewer", href: siteProfile.featuredRepoUrl },
   ];
 
   return (
     <Layout
-      title="Architecture, Cloud & Security"
-      description="Software architecture, cloud engineering, and security engineering work."
+      title="Application Security, AI Security & Platform"
+      description="Application security architecture, AI agent security, and platform security work."
     >
       {/* ------------------------------------------------------ HERO / SHEET 00 */}
       <section className="relative">

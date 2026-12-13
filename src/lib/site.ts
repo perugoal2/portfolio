@@ -26,9 +26,9 @@ export const withBasePath = (url: string): string => {
 
 export const siteProfile = {
   name: "Peru N",
-  headline: "Software Architect · Cloud Engineer · Security Engineer",
+  headline: "Application Security Architect · AI Agent Security · Platform Engineering",
   summary:
-    "I design secure, scalable software systems and turn complex cloud or AI workflows into products that feel clear, usable, and trustworthy.",
+    "I threat-model and secure applications, Kubernetes platforms and AI agents, and I build the tooling that makes security findings actionable for engineers. CISSP · CKA · 13 years from full-stack to platform security.",
   githubUrl: "https://github.com/perugoal2",
   featuredRepoUrl: "https://github.com/perugoal2/Agentic-Kubernetes-IaC-Security-Reviewer",
   linkedinUrl: "https://www.linkedin.com/in/peru-n-placeholder/",
@@ -76,20 +76,20 @@ export const homeHighlights: {
 }[] = [
   {
     value: "01",
-    label: "Local-first AI",
-    detail: "AI PDF Reader combines retrieval, local models, desktop packaging, and product UX.",
-    domain: "product",
+    label: "AppSec & threat modelling",
+    detail: "STRIDE plus business-logic and agentic threat models, trust boundaries, and controls that live in code rather than in prompts.",
+    domain: "security",
   },
   {
     value: "02",
-    label: "Platform & reliability",
-    detail: "Kubernetes and IaC tooling — from infrastructure security review to incident-reliability intelligence.",
-    domain: "cloud",
+    label: "AI agent & LLM security",
+    detail: "Grounded outputs gated by schemas, prompt-injection defences, tool authorisation, and abuse and cost controls for public AI APIs.",
+    domain: "security",
   },
   {
     value: "03",
-    label: "Security design",
-    detail: "Threat models, trust boundaries, and secure delivery decisions are part of the project story.",
-    domain: "security",
+    label: "Platform & DevSecOps",
+    detail: "Kubernetes and IaC security review, pipeline guardrails, and reliability tooling with measured evaluation.",
+    domain: "cloud",
   },
 ];
