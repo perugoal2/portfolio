@@ -1,0 +1,36 @@
+<svg width="1400" height="860" viewBox="0 0 1400 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="860" rx="36" fill="#0b0a0d"/>
+  <text x="72" y="88" fill="#ece7dd" font-family="Arial, sans-serif" font-size="34" font-weight="700">Vulnerability Advisory — Architecture</text>
+  <text x="72" y="126" fill="#9a9288" font-family="Arial, sans-serif" font-size="20">GHSA ingestion, hybrid retrieval, schema-gated synthesis, and monitoring from one Postgres store.</text>
+  <rect x="72" y="200" width="260" height="110" rx="22" fill="#15161d" stroke="#9a6fff"/>
+  <text x="202.0" y="255.0" text-anchor="middle" fill="#d5cfc4" font-family="Arial, sans-serif" font-size="24">GHSA database</text>
+  <text x="202.0" y="283.0" text-anchor="middle" fill="#9a9288" font-family="Arial, sans-serif" font-size="18">github/advisory-database</text>
+  <rect x="72" y="380" width="260" height="110" rx="22" fill="#15161d" stroke="#9a6fff"/>
+  <text x="202.0" y="435.0" text-anchor="middle" fill="#d5cfc4" font-family="Arial, sans-serif" font-size="24">Ingest + chunk</text>
+  <text x="202.0" y="463.0" text-anchor="middle" fill="#9a9288" font-family="Arial, sans-serif" font-size="18">embed advisories</text>
+  <rect x="450" y="290" width="300" height="120" rx="22" fill="#15161d" stroke="#3d63ff"/>
+  <text x="600.0" y="350.0" text-anchor="middle" fill="#d5cfc4" font-family="Arial, sans-serif" font-size="24">Postgres</text>
+  <text x="600.0" y="378.0" text-anchor="middle" fill="#9a9288" font-family="Arial, sans-serif" font-size="18">advisories · vectors · queries</text>
+  <rect x="450" y="520" width="300" height="110" rx="22" fill="#15161d" stroke="#3d63ff"/>
+  <text x="600.0" y="575.0" text-anchor="middle" fill="#d5cfc4" font-family="Arial, sans-serif" font-size="24">Grafana</text>
+  <text x="600.0" y="603.0" text-anchor="middle" fill="#9a9288" font-family="Arial, sans-serif" font-size="18">dashboards as code</text>
+  <rect x="870" y="170" width="440" height="100" rx="22" fill="#15161d" stroke="#9a6fff"/>
+  <text x="1090.0" y="220.0" text-anchor="middle" fill="#d5cfc4" font-family="Arial, sans-serif" font-size="24">FastAPI  /api/query</text>
+  <text x="1090.0" y="248.0" text-anchor="middle" fill="#9a9288" font-family="Arial, sans-serif" font-size="18">rate limit → cache → budget</text>
+  <rect x="870" y="320" width="440" height="100" rx="22" fill="#15161d" stroke="#9a6fff"/>
+  <text x="1090.0" y="370.0" text-anchor="middle" fill="#d5cfc4" font-family="Arial, sans-serif" font-size="24">Hybrid retrieval</text>
+  <text x="1090.0" y="398.0" text-anchor="middle" fill="#9a9288" font-family="Arial, sans-serif" font-size="18">lexical + dense, top-k</text>
+  <rect x="870" y="470" width="440" height="100" rx="22" fill="#15161d" stroke="#9a6fff"/>
+  <text x="1090.0" y="520.0" text-anchor="middle" fill="#d5cfc4" font-family="Arial, sans-serif" font-size="24">LLM synthesis</text>
+  <text x="1090.0" y="548.0" text-anchor="middle" fill="#9a9288" font-family="Arial, sans-serif" font-size="18">untrusted-input prompts</text>
+  <rect x="870" y="620" width="440" height="110" rx="22" fill="#15161d" stroke="#2fbf8f"/>
+  <text x="1090.0" y="675.0" text-anchor="middle" fill="#d5cfc4" font-family="Arial, sans-serif" font-size="24">Pydantic gate</text>
+  <text x="1090.0" y="703.0" text-anchor="middle" fill="#9a9288" font-family="Arial, sans-serif" font-size="18">cites only retrieved IDs</text>
+  <path d="M202 310V380" stroke="#8a8378" stroke-width="6" stroke-linecap="round"/>
+  <path d="M332 435H450" stroke="#8a8378" stroke-width="6" stroke-linecap="round"/>
+  <path d="M600 410V520" stroke="#8a8378" stroke-width="6" stroke-linecap="round"/>
+  <path d="M750 350H870" stroke="#8a8378" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1090 270V320" stroke="#8a8378" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1090 420V470" stroke="#8a8378" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1090 570V620" stroke="#8a8378" stroke-width="6" stroke-linecap="round"/>
+</svg>
